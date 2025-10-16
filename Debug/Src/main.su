@@ -1,0 +1,14 @@
+main.c:563:13:MX_GPIO_Init	48	static
+main.c:530:13:MX_USART2_UART_Init	8	static
+main.c:462:13:MX_TIM1_Init	104	static
+main.c:115:6:print_LCD_welcome	24	static
+main.c:137:9:print_LCD_GPS_Info	56	static
+main.c:218:6:parsing_GPS_Info	40	static
+main.c:280:6:get_tokens	16	static
+main.c:306:6:HAL_GPIO_EXTI_Callback	8	static
+main.c:334:6:HAL_UART_RxCpltCallback	8	static
+main.c:387:6:UART_message	8	static
+main.c:180:6:print_uart_GPS_Info	88	static
+main.c:402:6:SystemClock_Config	192	static
+main.c:54:5:main	312	static
+main.c:602:6:Error_Handler	0	static
